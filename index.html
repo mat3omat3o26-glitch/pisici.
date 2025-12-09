@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my first web-semantic</title>
+    <!--Estilos CSS en el mismo archivo html
+    <style>
+        h1{background-color: red; font-size: 3em;}
+        p{font-family: monospace; font-style: italic};
+    </style>
+    -->
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <header>
+        <figure>
+            <img src="https://images.pexels.com/photos/1543793/pexels-photo-1543793.jpeg" alt="logo de la web" />
+        </figure>
+        <nav id="menu-principal">
+            <ul>
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li>
+                    <a href="#blog">Blog</a>
+                </li>
+                <li>
+                    <a href="#contact">Contactar</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main content">
+        <section id="hero">
+            <figure id="background-hero">
+                <img src="https://images.pexels.com/photos/2061057/pexels-photo-2061057.jpeg" alt="pisica chopped" width="400px">
+            </figure>
+            <div id="text-hero">
+                <!--In line styles
+                <h1 style="background: red;" font-size: 3em >In line style</h1>
+            -->
+                <h1>My first web</h1>
+                <h2>blablabla</h2>
+                <p>by eu</p>
+            </div>
+            </section>
+            <!--seccion para el blog del sitio web-->
+            <section id="blog">
+                <h3>Blog</h3>
+                <article class="blog-post">
+                    <h4>noticia 1</h4>
+                    <figure class="img-post">
+                        <img src="https://images.pexels.com/photos/2194261/pexels-photo-2194261.jpeg" 
+                        alt="alta pisica chopped" width="300px">
+                    </figure>
+                    <div class="text-post">
+                        <p>
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero nihil culpa tempora earum laboriosam   
+                            harum beatae labore incidunt eveniet maxime architecto iste sit doloremque illo eius facilis, ab sed ullam!
+                        </p>
+                    </div>
+                </article>
+                 <article class="blog-post">
+                    <h4>noticia 2</h4>
+                    <figure class="img-post">
+                        <img src="https://images.pexels.com/photos/127028/pexels-photo-127028.jpeg" 
+                        alt="alta pisica chopped" width="300px">
+                    </figure>
+                    <div class="text-post">
+                        <p>
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero nihil culpa tempora earum laboriosam   
+                            harum beatae labore incidunt eveniet maxime architecto iste sit doloremque illo eius facilis, ab sed ullam!
+                        </p>
+                    </div>
+                </article>
+                 <article class="blog-post">
+                    <h4>noticia 3</h4>
+                    <figure class="img-post">
+                        <img src="https://images.pexels.com/photos/10648749/pexels-photo-10648749.jpeg" 
+                        alt="alta pisica chopped" width="300px">
+                    </figure>
+                    <div class="text-post">
+                        <p>
+                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vero nihil culpa tempora earum laboriosam   
+                            harum beatae labore incidunt eveniet maxime architecto iste sit doloremque illo eius facilis, ab sed ullam!
+                        </p>
+                    </div>
+                </article>
+            </section>
+            <section id="conact">
+                <h2>Contactar</h2>
+                <form action="contact-form.js" method="post">
+                    <label for="name">Name: </label>
+                    <input type="text" id="name" name="name" />
+                
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email"/>
+                    <button type="submit">Send</button>
+                    <button type="reset">Clean data</button>
+                </form>
+        </section>
+    </main>
+    <footer>
+        <div id="social-media">
+            <h2>Social Media</h2>
+            <ul>
+                <li>
+                    <a href="#">Github</a>
+                </li>
+                <li>
+                    <a href="#">Instragram</a>
+                </li>
+                <li>
+                    <a href="#">Tiktok</a>
+                </li>
+                <li>
+                    <a href="#">Youtube</a>
+                </li>
+            </ul>
+        </div>
+        <div id="copyright">
+            <p>Created by mateo 🤔</p>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/CC_BY-SA_icon.svg/2560px-CC_BY-SA_icon.svg.png"
+            alt="copyright" width="120px">
+            <p>License Creative Commons</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/*Comentarios en CSS*/
+/* Estilos en cascada, se aplica el ultimo.
+h1{
+    background-color: red;
+    font-size: 3em;
+}
+
+h1{
+    background-color: lightsalmon;
+}
+*/
+/*selector universal,aplica peste tot
+*{
+    background: red;
+}
+*/
+
+body {
+    background: black;
+    color: greenyellow;
+    font-family: monospace;
+}
+
+h2{
+    background-color: greenyellow;
+    color: black;
+}
+
+header{
+    width: 100%;
+}
+
+header figure{
+    width="40px"
+    margin: 0 auto;
+}
+
+header figure img{
+    width: 100%;
+}
+header ul{
+    list-style: none;
+    text-align: center;
+}
